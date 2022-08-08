@@ -6,4 +6,4 @@ This library aims to create an interface for all those personal, and GDPR compli
 
 [How the Validation works?](https://github.com/humandataincome/hudi-packages-connectors/wiki/Validator)
 
-[How to request your datasource](https://github.com/humandataincome/hudi-packages-connectors/wiki/Datasource-request)
+[How to request your datasource](https://github.com/humandataincome/hudi-packages-connectors/wiki/Datasource#how-to-request-your-datasource)
