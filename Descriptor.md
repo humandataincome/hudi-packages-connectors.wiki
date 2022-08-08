@@ -1,5 +1,6 @@
 The file [descriptor.json](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/descriptor/descriptor.json) is composed by two different sections: 
 1. The first one is the list of retrieving procedures steps for each Datasource, a single procedure can be described in multiple languages and for multiple platforms (mobile or desktop).
+
 2. The second one is the description of each single datasource file given its unique code. Here an exemple:
 ```
 {
