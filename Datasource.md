@@ -1,3 +1,4 @@
+## Introduction
 A Datasource is a set of information related to the activities performed into a specific website/app/social network.
 These information can be retrieved by anyone and must be GDPR compliant and usually are returned as a zip file containing a set of files JSON, CSV, HTML, TEXT or other extensions.
 
@@ -28,12 +29,12 @@ Datasources' models are the final endpoints of the library: the interfaces repre
 * [TikTok](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/source/tiktok/model.tiktok.ts)
 * [Twitter](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/source/twitter/model.twitter.ts)
 
+### Aggregators models
+* [Processor](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/utils/processor/processor.aggregator.model.ts)
+
 ***
 
 ## How to request your Datasource
-
-### Aggregators models
-* [Processor](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/utils/processor/processor.aggregator.model.ts)
 
 ### Instagram
 You can find the guide at this link: https://help.instagram.com/181231772500920 under the section **Downloading a copy of your data on Instagram**.
