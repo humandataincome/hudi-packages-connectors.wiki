@@ -1,3 +1,5 @@
+Datasources' models are the final endpoints of the library: the interfaces represents and standardizes the information contained into datasources' files.
+
 ### Datasources models
 * [Amazon](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/source/amazon/model.amazon.ts)
 * [Facebook](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/source/facebook/model.facebook.ts)
@@ -9,5 +11,3 @@
 * [Shopify](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/source/shopify/model.shopify.ts)
 * [TikTok](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/source/tiktok/model.tiktok.ts)
 * [Twitter](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/source/twitter/model.twitter.ts)
-
-### Datasources aggregators models
