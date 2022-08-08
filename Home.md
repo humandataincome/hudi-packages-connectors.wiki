@@ -1,4 +1,4 @@
-This library aims to create an interface for all those personal, and GDPR compliant, social networks, app or websites' datasources in order to facilitate the storing, distribution and analysis of the information contained into them providing a description, validation and a processing for each datasource.
+This library aims to create an interface for all those personal, and GDPR compliant, social networks, app or websites' datasources in order to facilitate the storing, distribution and analysis of the information contained into them providing a description, validation and a processing for each one.
 
 [What is a Datasource?](https://github.com/humandataincome/hudi-packages-connectors/wiki/Datasource)
 
