@@ -108,4 +108,7 @@ Go to https://www.reddit.com/settings/data-request, select GDPR and send the req
 
 ## Add a new Datasource
 To add a new Datasource there are few steps to follow:
+
 1. 
+2.
+3.
