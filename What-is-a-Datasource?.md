@@ -11,3 +11,4 @@ export enum FileCodeFacebook {
     ...
 }
 ```
+All datasources' codes can be found under [descriptor.enum.ts](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/descriptor/descriptor.enum.ts) file.
