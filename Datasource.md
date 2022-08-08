@@ -34,6 +34,16 @@ Datasources' models are the final endpoints of the library: the interfaces repre
 
 ***
 
+## Services
+Each datasource has is own Service (e.g [AmazonService](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/source/amazon/service.amazon.ts)) that is used to elaborate a model from the row data from datasources' files.
+
+***
+
+## Processors
+Each datasource has is own Processor (e.g [ProcessorFacebook](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/source/facebook/processor.facebook.ts) that is used to process the result of the service and create a set of information described into the Aggregator Model.
+
+***
+
 ## How to request your Datasource
 
 ### Instagram
