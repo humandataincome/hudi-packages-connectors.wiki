@@ -39,7 +39,7 @@ Datasources' models are the final endpoints of the library: the interfaces repre
 ***
 
 ## Services
-Each datasource has is own Service (e.g [AmazonService](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/source/amazon/service.amazon.ts)) that is used to elaborate a model from the row data from datasources' files.
+Each datasource has is own Service (e.g [AmazonService](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/source/amazon/service.amazon.ts)) that is used to parse and elaborate a model from the row data from datasources' files.
 
 ```ts
 import {ServiceInstagram} from '@humandataincome/connectors';
