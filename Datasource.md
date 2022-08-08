@@ -109,9 +109,7 @@ Go to https://www.reddit.com/settings/data-request, select GDPR and send the req
 ## Add a new Datasource
 To add a new Datasource there are few steps to follow:
 
-1. Add a new, representative and unique DataSourceCode on this [file](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/descriptor/descriptor.enum.ts)
+1. Add a new, representative and unique DataSourceCode on [descriptor.enum](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/descriptor/descriptor.enum.ts)
 2. if the Datasource can be exported, describe the procedure into the [descriptor.json](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/descriptor/descriptor.json), skip this step otherwise.
-3. If the Datasource contains multiple files (e.g Zip file), skip this step otherwise:
-  3.1. rrr
-  3.2. rrr
+3. If the Datasource contains multiple files (e.g Zip file) add a new FileCode[DatasourceName] into [descriptor.enum](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/descriptor/descriptor.enum.ts), skip this step otherwise.
 4. ggg
