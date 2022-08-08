@@ -2,6 +2,8 @@
 A Datasource is a set of information related to the activities performed into a specific website/app/social network.
 These information can be retrieved by anyone and must be GDPR compliant and usually are returned as a zip file containing a set of files JSON, CSV, HTML, TEXT or other extensions.
 
+***
+
 Every datasource has a unique code (e.g. Facebook code is "FACEBOOK") and an enumeration of file codes: each file code is a RegEx that matches a corresponding file contained into the zip file.
 Here an example:
 ```ts
@@ -13,6 +15,8 @@ export enum FileCodeFacebook {
 }
 ```
 All datasources' codes can be found under [descriptor.enum.ts](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/descriptor/descriptor.enum.ts) file.
+
+***
 
 ## Models
 Datasources' models are the final endpoints of the library: the interfaces represents and standardizes the information contained into datasources' files.
@@ -99,3 +103,9 @@ Go to https://www.tiktok.com/setting and follow the procedure after clicking Dow
 
 ### Reddit
 Go to https://www.reddit.com/settings/data-request, select GDPR and send the request.
+
+***
+
+## Add a new Datasource
+To add a new Datasource there are few steps to follow:
+1. 
