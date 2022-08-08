@@ -27,3 +27,6 @@ Datasources' models are the final endpoints of the library: the interfaces repre
 * [Shopify](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/source/shopify/model.shopify.ts)
 * [TikTok](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/source/tiktok/model.tiktok.ts)
 * [Twitter](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/source/twitter/model.twitter.ts)
+
+### Aggregators models
+* [Processor](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/utils/processor/processor.aggregator.model.ts)
