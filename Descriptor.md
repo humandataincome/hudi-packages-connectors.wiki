@@ -36,6 +36,7 @@ The descriptor.json file is described by the [DescriptorModel](https://github.co
 
 ## Desscriptor Enum
 The file [descriptor.enum.ts](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/descriptor/descriptor.enum.ts) contains a set of enumarations: 
-1. **DataSourceCode** - describes all the mapped datasources
-2. **RetrievingProcedureType** - 
-3. FileExtensions
+1. **DataSourceCode** - list of all the mapped datasources
+2. **RetrievingProcedureType** - identify a retrieving procedure type in descriptor.json
+3. **FileExtensions** - identify a specific file extension 
+4. **LanguageCode** - enumeration of language codes
