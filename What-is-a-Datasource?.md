@@ -4,13 +4,11 @@ These information can be retrieved by anyone and must be GDPR compliant and usua
 Every datasource has a unique code (e.g. Facebook code is "FACEBOOK") and an enumeration of file codes: each file code is a RegEx that matches a corresponding file contained into the zip file.
 Here an example:
 ```ts
-export enum FileCodeInstagram {
-    PERSONAL_INFO = 'account_information/personal_information.json',
-    ACCOUNT_NOT_INTERESTED = 'ads_and_content/accounts_you\'re_not_interested_in.json',
-    ADS_CLICKED = 'ads_and_content/ads_clicked.json',
-    ADS_USING_YOUR_INFO = 'ads_and_businesses/advertisers_using_your_activity_or_information.json',
-    ADS_VIEWED = 'ads_and_content/ads_viewed.json',
-    POSTS_VIEWED = 'ads_and_content/posts_viewed.json',
+export enum FileCodeFacebook {
+    ADS_INTERACTED_WITH = 'ads_information/advertisers_you\'ve_interacted_with.json',
+    ADS_USING_YOUR_ACTIVITY = 'ads_information/advertisers_using_your_activity_or_information.json',
+    INFO_SUBMITTED_ADS = 'ads_information/information_you\'ve_submitted_to_advertisers.json',
+    APP_WEBSITES = 'apps_and_websites_off_of_facebook/apps_and_websites.json',
     ...
 }
 ```
