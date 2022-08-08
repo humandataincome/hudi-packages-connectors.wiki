@@ -32,3 +32,5 @@ The file [descriptor.json](https://github.com/humandataincome/hudi-packages-conn
    ]
 }
  ```
+
+## Descriptor Model
