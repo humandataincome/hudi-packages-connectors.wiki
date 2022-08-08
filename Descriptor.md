@@ -40,4 +40,4 @@ The file [descriptor.enum.ts](https://github.com/humandataincome/hudi-packages-c
 2. **RetrievingProcedureType** - identify a retrieving procedure type in descriptor.json
 3. **FileExtensions** - identify a specific file extension 
 4. **LanguageCode** - enumeration of language codes
-5. **FileCode** - super typegrouping all the specific datasource' files codes enumerations (e.g FileCodeInstagram)
+5. **FileCode** - super type grouping all the specific datasource' files codes enumerations (e.g FileCodeInstagram)
