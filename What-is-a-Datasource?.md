@@ -6,9 +6,7 @@ Here an example:
 ```ts
 export enum FileCodeFacebook {
     ADS_INTERACTED_WITH = 'ads_information/advertisers_you\'ve_interacted_with.json',
-    ADS_USING_YOUR_ACTIVITY = 'ads_information/advertisers_using_your_activity_or_information.json',
-    INFO_SUBMITTED_ADS = 'ads_information/information_you\'ve_submitted_to_advertisers.json',
-    APP_WEBSITES = 'apps_and_websites_off_of_facebook/apps_and_websites.json',
+    ADS_USING_YOUR_ACTIVITY = 'ads_information/advertisers_using_your_activity_or_information.json',MESSAGE_CONVERSATION = `messages/inbox/(.*)/message_1.json`,
     ...
 }
 ```
