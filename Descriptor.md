@@ -32,4 +32,4 @@ The file [descriptor.json](https://github.com/humandataincome/hudi-packages-conn
    ]
 }
  ```
- The json file is described by the [DescriptorModel](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/descriptor/descriptor.model.ts) and parsed by the [DescriptorService](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/descriptor/descriptor.service.ts)
+The descriptor.json file is described by the [DescriptorModel](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/descriptor/descriptor.model.ts) and parsed through the [DescriptorService](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/descriptor/descriptor.service.ts).
