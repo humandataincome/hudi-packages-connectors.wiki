@@ -28,4 +28,4 @@ const validatedZip: ValidationReturn = await ValidatorFiles.validateZip(zipFile,
         maxBytesZipFile: 30e9,
     });
 ````
-The **validateZip** is time efficient but hungry of memory space, that's why is indicated if the zip file in input isn't very large. The method **validateZipStream** takes in input a zip file as ReadableStream and return an Observable: the zip file is streammed and validated keeping the memory usage limited to few hundreds of MegaBytes.
+The **validateZip** is time efficient but hungry of memory space, that's why is indicated for not very big zip files. The method **validateZipStream** takes in input a zip file as ReadableStream and return an Observable: the zip file is streammed and validated keeping the memory usage limited to few hundreds of MegaBytes.
