@@ -1,4 +1,4 @@
-## Descriptor json
+## Descriptor Model
 The file [descriptor.json](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/descriptor/descriptor.json) is composed by two different sections: 
 1. The first one is the list of retrieving procedures steps for each Datasource, a single procedure can be described in multiple languages and for multiple platforms (mobile or desktop).
 
@@ -32,5 +32,4 @@ The file [descriptor.json](https://github.com/humandataincome/hudi-packages-conn
    ]
 }
  ```
-
-## Descriptor Model
+ The json file is described by the [descriptor.model.ts](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/descriptor/descriptor.model.ts)
