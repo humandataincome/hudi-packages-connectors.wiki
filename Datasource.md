@@ -37,10 +37,27 @@ Datasources' models are the final endpoints of the library: the interfaces repre
 ## Services
 Each datasource has is own Service (e.g [AmazonService](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/source/amazon/service.amazon.ts)) that is used to elaborate a model from the row data from datasources' files.
 
+```ts
+import {ServiceInstagram} from '@humandataincome/connectors';
+
+//fileBuffer is the file 'account_information/personal_information.json' into the Instagram data source, as Uint8Array
+let result = await ServiceInstagram.parsePersonalInformation(fileBuffer);
+```
+
 ***
 
 ## Processors
 Each datasource has is own Processor (e.g [ProcessorFacebook](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/source/facebook/processor.facebook.ts) that is used to process the result of the service and create a set of information described into the Aggregator Model.
+
+Each Processor has an **aggregatorFactory** method take in input the zip file as Uint8Array and an optional set of configurable parameters.
+```ts
+import {ProcessorInstagram} from '@humandataincome/connectors';
+
+let aggregator = await ProcessorInstagram.aggregatorFactory(zipFile, {
+    timeIntervalDays: 180,
+    throwExceptions: false,
+});
+```
 
 ***
 
