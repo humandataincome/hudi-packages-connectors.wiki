@@ -7,7 +7,7 @@ Here an example:
 export enum FileCodeFacebook {
     ADS_INTERACTED_WITH = 'ads_information/advertisers_you\'ve_interacted_with.json',
     ADS_USING_YOUR_ACTIVITY = 'ads_information/advertisers_using_your_activity_or_information.json',
-MESSAGE_CONVERSATION = `messages/inbox/(.*)/message_1.json`,
+    MESSAGE_CONVERSATION = `messages/inbox/(.*)/message_1.json`,
     ...
 }
 ```
