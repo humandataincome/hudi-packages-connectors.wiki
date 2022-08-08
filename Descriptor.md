@@ -11,11 +11,7 @@ The file [descriptor.json](https://github.com/humandataincome/hudi-packages-conn
             {
                "fileCode": "ACCOUNT_INFO",
                "fileContent": "Country code, first and last login date"
-            },
-            {
-               "fileCode": "PERSONAL_INFO",
-               "fileContent": "Used for technical reasons (no personal info are used). It contains your Email, phone number, username, name, gender."
-            },
+            }
             {
                "fileCode": "ADS_USING_YOUR_INFO",
                "fileContent": "Advertisers that are using your instagram information"
