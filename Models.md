@@ -9,3 +9,5 @@
 * Shopify
 * TikTok
 * Twitter
+
+### Datasources aggregators models
