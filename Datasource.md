@@ -109,7 +109,9 @@ Go to https://www.reddit.com/settings/data-request, select GDPR and send the req
 ## Add a new Datasource
 To add a new Datasource there are few steps to follow:
 
-1. Add a new, representative and unique DataSourceCode on [descriptor.enum](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/descriptor/descriptor.enum.ts)
+1. Add a new, representative and unique DataSourceCode on [descriptor.enum](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/descriptor/descriptor.enum.ts).
 2. if the Datasource can be exported, describe the procedure into the [descriptor.json](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/descriptor/descriptor.json), skip this step otherwise.
-3. If the Datasource contains multiple files (e.g Zip file) add a new FileCode[DatasourceName] into [descriptor.enum](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/descriptor/descriptor.enum.ts), skip this step otherwise.
-4. ggg
+3. If the Datasource contains multiple files (e.g Zip file) add a new enumeration into [descriptor.enum](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/descriptor/descriptor.enum.ts) with a RegEx for each file of the new datasource then add the enumeration to the FileCode type, add a description for each new FileCode into [descriptor.json](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/descriptor/descriptor.json), skip this step otherwise.
+4. Create a new folder under [src/source](https://github.com/humandataincome/hudi-packages-connectors/tree/master/src/source).
+5. In the new folder, create a Model containing the datasource information's description.
+6. In the new folder, and if the datasource is contained into a set of files then a Validator and Service must be added. The Validator must have a default list of FileCodes, must extends the [ValidatorDatasource](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/utils/validator/validator.datasource.ts)class
