@@ -20,7 +20,7 @@
 
 ## A new Processor
 1. Create a new **Processor** file under the new folder (e.g. /src/source/theguradian/processor.theguardian.ts), it must implements **ProcessorDatasource** using the decorator ``@staticImplements<ProcessorDatasource>()``.
-``
+``ts
 @staticImplements<ProcessorDatasource>()
 export class ProcessorTheguardian {
 ...
