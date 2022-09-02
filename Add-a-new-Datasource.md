@@ -19,6 +19,12 @@
 3. Update all the functions related functions under [Selector](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/utils/selector.ts).
 
 ## A new Processor
-1. Create a new **Processor** file under the new folder (e.g. /src/source/theguradian/processor.theguardian.ts), it must implements **ProcessorDatasource** using the decorator ``@staticImplements<ProcessorDatasource>()``
+1. Create a new **Processor** file under the new folder (e.g. /src/source/theguradian/processor.theguardian.ts), it must implements **ProcessorDatasource** using the decorator ``@staticImplements<ProcessorDatasource>()``.
+``
+@staticImplements<ProcessorDatasource>()
+export class ProcessorTheguardian {
+...
+}
+``
 2. Update all the functions related functions under [Selector](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/utils/selector.ts).
 
