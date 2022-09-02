@@ -1,4 +1,4 @@
-## Introduction
+# Introduction
 A Datasource is a set of information related to the activities performed into a specific website/app/social network.
 These information can be retrieved by anyone and must be GDPR compliant and usually are returned as a zip file containing a set of files JSON, CSV, HTML, TEXT or other extensions.
 
