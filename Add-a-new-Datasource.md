@@ -1,10 +1,23 @@
-## Add a new Datasource
-To add a new Datasource there are few steps to follow:
+## Procedure to add a new Model
+1. Add a new unique DatasourceCode on [descriptor.enum](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/descriptor/descriptor.enum.ts) (e.g. THEGUARDIAN = "THEGUARDIAN").
+2. Create a new folder under [src/source](https://github.com/humandataincome/hudi-packages-connectors/tree/master/src/source) (e.g. /src/source/theguardian). 
+3. In the new folder, create a Model (model.theguardian.ts) containing all the interfaces that describes the datasource's information.
+4. Add the new file to the [index.ts](https://github.com/humandataincome/hudi-packages-connectors/tree/master/src/source/index.ts) under /source/ folder (export * from './theguardian/model.theguardian').
 
-1. Add a new, representative and unique DataSourceCode on [descriptor.enum](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/descriptor/descriptor.enum.ts).
-2. if the Datasource can be exported, describe the procedure into the [descriptor.json](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/descriptor/descriptor.json), skip this step otherwise.
-3. If the Datasource contains multiple files (e.g Zip file) add a new enumeration into [descriptor.enum](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/descriptor/descriptor.enum.ts) with a RegEx for each file of the new datasource then add the enumeration to the FileCode type, add a description for each new FileCode into [descriptor.json](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/descriptor/descriptor.json), skip this step otherwise.
-4. Create a new folder under [src/source](https://github.com/humandataincome/hudi-packages-connectors/tree/master/src/source).
-5. In the new folder, create a Model containing the datasource information's description.
-6. In the new folder, if the datasource is contained into a set of files, a Validator and Service must be added. The Validator must have a default list of FileCodes, must extends the [ValidatorDatasource](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/utils/validator/validator.datasource.ts) class and overwrite the functions to let the FileCodes' RegEx match the files' pathnames. The Service must parse each file and map it into an interface of thr Model, must have a **parseFile** function.
-Then add a new case for the new Datsource into the switch-case block of **validatorSelector** method into [ValidatorFiles](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/utils/validator/validator.files.ts), of **getFileCodeEnumFromDatasourceCode** into [DescriptorService](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/descriptor/descriptor.service.ts) and another in **findChangesIntoFiles** method into [MonitoringSource](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/utils/monitoring/monitoring.source.ts).
+## Procedure to add a Validator for the Model
+1. If the Datasource contains multiple files (e.g Google datasource) add a new **Enumeration** into [descriptor.enum](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/descriptor/descriptor.enum.ts) with a RegEx for each file of the new datasource 
+2. Add the new enumeration to the **FileCode** type
+3. Add a description for each new FileCode into [descriptor.json](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/descriptor/descriptor.json), skip this step otherwise.
+4. if the Datasource can be exported, describe the procedure into the [descriptor.json](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/descriptor/descriptor.json).
+5. Create a new Validator file under the new folder (e.g. /src/source/theguradian/validator.theguardian.ts). The Validator must have a default list of FileCodes, must extends the [ValidatorDatasource](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/utils/validator/validator.datasource.ts) class and overwrite the functions to let the FileCodes' RegEx match the files' pathnames.
+6. Update all the functions related functions under [Selector](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/utils/selector.ts).
+
+## Procedure to add a Service for the Model
+1. Create a new **Service** file under the new folder (e.g. /src/source/theguradian/service.theguardian.ts).
+2. The Service must parse each file of the Datasource and map them into a specific **interface** of the Model, must have a **parseFile** function.
+3. Update all the functions related functions under [Selector](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/utils/selector.ts).
+
+## Procedure to add a Processor for the Model
+1. Create a new **Processor** file under the new folder (e.g. /src/source/theguradian/processor.theguardian.ts).
+2. Update all the functions related functions under [Selector](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/utils/selector.ts).
+
