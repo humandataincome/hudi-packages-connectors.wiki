@@ -20,7 +20,8 @@ All datasources' codes can be found under [descriptor.enum.ts](https://github.co
 
 ## Models
 Datasources' models are the final endpoints of the library: the interfaces represents and standardizes the information contained into datasources' files.
-Each Datasource has an **Aggregator Interface** inside the model that contains all the most relevant information of the datasource itself. The Aggregator is build by its own Process through the Service's parsing functions.
+Each Datasource has an **Aggregator Interface** inside the model that contains all the most relevant information of the datasource itself.
+The Aggregator is build by its own Process through the Service's parsing functions.
 
 ### Datasources models
 * [Amazon](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/source/amazon/model.amazon.ts)
