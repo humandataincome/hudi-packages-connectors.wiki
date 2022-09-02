@@ -38,7 +38,7 @@ Each Datasource has an **Aggregator Interface** inside the model that contains a
 ***
 
 ## Services
-Each datasource has is own Service (e.g [AmazonService](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/source/amazon/service.amazon.ts)) that is used to parse and elaborate a model from the row data from datasources' files.
+Each datasource has is own Service (e.g [AmazonService](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/source/amazon/service.amazon.ts)) that is a set of parsing functions necessary to elaborate a model from the row data from datasources' files.
 
 ```ts
 import {ServiceInstagram} from '@humandataincome/connectors';
