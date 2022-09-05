@@ -14,11 +14,13 @@ If you are a **Data Provider** and you want to upload the model of your data, fo
 4. if the Datasource can be exported, describe the procedure into the [descriptor.json](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/descriptor/descriptor.json).
 5. Create a new Validator file under the new folder (e.g. /src/source/theguradian/validator.theguardian.ts). The Validator must have a default list of FileCodes, must extends the [ValidatorDatasource](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/utils/validator/validator.datasource.ts) class and overwrite the functions to let the FileCodes' RegEx match the files' pathnames.
 6. Update all the functions related functions under [Selector](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/utils/selector.ts).
+7. Update the [index.ts](https://github.com/humandataincome/hudi-packages-connectors/tree/master/src/source/index.ts)
 
 ## A new Service
 1. Create a new **Service** file under the new folder (e.g. /src/source/theguradian/service.theguardian.ts).
 2. The Service must parse each file of the Datasource and map them into a specific **interface** of the Model, must have a **parseFile** function.
 3. Update all the functions related functions under [Selector](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/utils/selector.ts).
+4. Update the [index.ts](https://github.com/humandataincome/hudi-packages-connectors/tree/master/src/source/index.ts)
 
 ## A new Processor
 1. Create a new **Processor** file under the new folder (e.g. /src/source/theguradian/processor.theguardian.ts), it must implements **ProcessorDatasource** using the decorator ``@staticImplements<ProcessorDatasource>()``.
@@ -31,4 +33,5 @@ export class ProcessorTheguardian {
 ```
 
 2. Update all the functions related functions under [Selector](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/utils/selector.ts).
+3. Update the [index.ts](https://github.com/humandataincome/hudi-packages-connectors/tree/master/src/source/index.ts)
 
