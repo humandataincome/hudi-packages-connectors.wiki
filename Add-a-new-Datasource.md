@@ -1,5 +1,5 @@
 # Procedures 
-If you are a **Data Provider** and you want to upload the model of the data you proivide, follow this guide:
+If you are a **Data Provider** and you want to upload the model of your data, follow this guide:
 
 ## A new Model
 1. Add a new unique DatasourceCode on [descriptor.enum](https://github.com/humandataincome/hudi-packages-connectors/blob/master/src/descriptor/descriptor.enum.ts) (e.g. THEGUARDIAN = "THEGUARDIAN").
